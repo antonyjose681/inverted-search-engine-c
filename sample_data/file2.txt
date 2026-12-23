@@ -1,0 +1,3 @@
+Inverted search maps every word to its source files and frequency count.
+Antony designed this 2026 edition using hash tables, sorted buckets, and clean C11 code.
+Search fast, search accurately!

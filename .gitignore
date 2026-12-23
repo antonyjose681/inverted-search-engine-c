@@ -1,0 +1,22 @@
+# Build artifacts
+build/
+*.o
+*.out
+*.exe
+*.d
+
+# Temporary backup & test output files
+backup.txt
+*.bak
+*.tmp
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db

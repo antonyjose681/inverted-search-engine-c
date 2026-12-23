@@ -1,0 +1,2 @@
+Data structures like hash tables and singly linked lists enable rapid search lookups.
+Backup files persist the inverted index so Antony can restore and extend it anytime.

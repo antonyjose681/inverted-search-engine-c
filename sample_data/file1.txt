@@ -1,0 +1,3 @@
+Antony built this Inverted Search engine in C11.
+Hash tables and linked lists make full-text search fast and reliable!
+Data structures power modern search systems.
